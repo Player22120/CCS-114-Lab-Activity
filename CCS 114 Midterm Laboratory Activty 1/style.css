@@ -1,0 +1,52 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.featured-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  div {
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    img {
+      height: 50%;
+    }
+  }
+}
+
+.hero-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 90vh;
+  text-align: center;
+}
+
+.card-img-top {
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card {
+  padding: 0.5%;
+}
+
+.section {
+  margin-top: 3%;
+  h2 {
+    margin-bottom: 2%;
+  }
+  margin-bottom: 3%;
+}
+
+.pagination {
+  justify-content: center;
+}
